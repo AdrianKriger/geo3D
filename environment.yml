@@ -15,6 +15,7 @@ dependencies:
 - scipy
 - numpy
 - shapely
+- networkx
 - trimesh                             #- .obj creation	
 - pip
 - pip:
